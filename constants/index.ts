@@ -67,27 +67,27 @@ export const CATEGORIES = [
 export const offers = [
     {
         id: 1,
-        title: "WINTER COMBO",
+        title: "SUMMER COMBO",
         image: burgerOne,
-        color: "#5cd30d",
+        color: "#D33B0D",
     },
     {
         id: 2,
-        title: "CHESSE BURGER",
+        title: "BURGER BASH",
         image: burgerTwo,
-        color: "#dfb50c",
+        color: "#DF5A0C",
     },
     {
         id: 3,
-        title: "PIZZA",
+        title: "PIZZA PARTY",
         image: pizzaOne,
-        color: "#d57a09",
+        color: "#084137",
     },
     {
         id: 4,
-        title: "BURRITO",
+        title: "BURRITO DELIGHT",
         image: buritto,
-        color: "#ffd600",
+        color: "#EB920C",
     },
 ];
 

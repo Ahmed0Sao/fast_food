@@ -1,11 +1,11 @@
 import {View, Text} from 'react-native'
 
-
-const Search = () => {
+const Profile = () => {
     return (
         <View>
-            <Text>Search</Text>
+            <Text>Profile</Text>
         </View>
     )
 }
-export default Search
+
+export default Profile
